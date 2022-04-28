@@ -19,3 +19,7 @@ systemctl restart network
 
 ### Adding a named sudo user
 
+adduser group16
+
+Fill out the prompts, everything after setting your password can be left blank (spam enter)
+

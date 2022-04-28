@@ -1,3 +1,10 @@
+## Config
+
+hostname: centos-group16
+
+ip/mask: 172.16.50.5/29
+
+
 ### IP Assignment
 
 CentOS comes standard with nmtui, a gui for Network Manager and for dealing with the network assignments for CentOS.
@@ -22,4 +29,5 @@ systemctl restart network
 adduser group16
 
 Fill out the prompts, everything after setting your password can be left blank (spam enter)
+
 

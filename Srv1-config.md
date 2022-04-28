@@ -1,6 +1,6 @@
 Hostname set to: srv1
 
-IP = 172.16.200.20
+IP = 172.16.200.10
 
 ADDS + DNS: group16.local
 

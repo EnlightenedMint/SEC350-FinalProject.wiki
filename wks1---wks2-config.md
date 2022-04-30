@@ -1,6 +1,6 @@
 Hostname: wks01
 
-<Updated Chrome>
+Updated Chrome
 
 IP = 172.16.150.5
 

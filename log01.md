@@ -1,3 +1,5 @@
+Add named user: group16
+
 Set up proper networking settings with nmtui:
 
 ![image](https://user-images.githubusercontent.com/70814400/166946946-4bfbcb32-19b8-4c7d-bb76-a1668b3c9226.png)

@@ -2,6 +2,9 @@ Use blumira poshim to install syslog and automate log collection.
 
 `https://www.blumira.com/integration/poshim-automate-windows-log-collection/`
 
+***
+
+
 Create sidecar and sidecar config similar to winlogbeat lab. 
 
 ![image](https://user-images.githubusercontent.com/70814400/167204770-bf055aea-18f6-465d-bcb0-38717437f2a8.png)
@@ -54,6 +57,12 @@ winlogbeat:
   event_logs:
    - name: Microsoft-Windows-Sysmon/Operational
 ```
+
+
+***
+Set up authentication stream in Graylog (Check 'remove matches from all messages stream')
+
+Create a rule set and use desired event IDs in link below.
 
 Event IDs: `https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon#events`
 

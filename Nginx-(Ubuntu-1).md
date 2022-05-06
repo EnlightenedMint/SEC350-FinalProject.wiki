@@ -9,6 +9,9 @@ sudo systemctl status nginx -> vi /var/www/html/index.html -> restart nginx
 auth,authpriv.*@172.16.200.10:1514;RSYSLOG_SyslogProtocol23Format >> /etc/rsyslog.d/sec350.conf -> restart syslog
 
 Http logs: 
+
+Resource: `https://scriptingis.life/NGINX-Syslog-Graylog/`
+
 Edit `/etc/nginx/nginx.conf` -> add to Logging settings section
 ```
 log_format graylog_json escape=json '{ "nginx_timestamp": "$time_iso8601", '

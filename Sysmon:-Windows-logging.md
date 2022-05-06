@@ -55,4 +55,4 @@ winlogbeat:
    - name: Microsoft-Windows-Sysmon/Operational
 ```
 
-Event IDs: https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon#events
+Event IDs: `https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon#events`

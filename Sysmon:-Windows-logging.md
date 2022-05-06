@@ -54,3 +54,5 @@ winlogbeat:
   event_logs:
    - name: Microsoft-Windows-Sysmon/Operational
 ```
+
+Event IDs: https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon#events

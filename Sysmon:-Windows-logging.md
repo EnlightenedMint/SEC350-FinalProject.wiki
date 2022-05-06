@@ -67,3 +67,5 @@ Create a rule set and use desired event IDs in link below.
 Event IDs: `https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon#events`
 
 ![image](https://user-images.githubusercontent.com/70814400/167207595-37a09e6a-fe72-4109-bd71-479c51845e22.png)
+
+Create dashboard to display desired information.

@@ -24,3 +24,10 @@ Install wireguard package on PFsense using the package manager.
 
 
 ![image](https://user-images.githubusercontent.com/70814400/167228822-375ce4a0-0a80-4a85-a844-a2d0e4f7fbe6.png)
+
++++ RDP
+
+Go to srv1 -> Enable Remote Desktop on "Local Server" screen -> Add your desired admin user -> apply
+
+![image](https://user-images.githubusercontent.com/70814400/167229432-23bf551d-4b9f-4e0a-acef-c86ee8ac7e35.png)
+

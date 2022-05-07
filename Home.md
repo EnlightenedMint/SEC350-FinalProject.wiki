@@ -1,6 +1,6 @@
 Welcome to the SEC350-FinalProject wiki!
 
-![image](https://user-images.githubusercontent.com/70814400/166952203-0af14ea3-0a38-4dbe-955b-2e14627dc944.png)
+![netdiagram](https://user-images.githubusercontent.com/70814400/167230720-c4555de9-5420-4eab-aec7-a7c5dd39d9d8.png)
 
 
 Subnet table:
